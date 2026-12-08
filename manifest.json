@@ -1,0 +1,24 @@
+{
+ "name": "Uç Beyleri · Osmanlı 1281–1640",
+ "short_name": "Uç Beyleri",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#120f0b",
+ "theme_color": "#120f0b",
+ "lang": "tr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
